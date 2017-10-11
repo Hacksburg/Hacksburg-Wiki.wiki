@@ -1,5 +1,7 @@
-This is an old page, for archival purposes only. Hacksburg now has two 3D printers; the [[Printrbot Simple Maker's Kit]] and the [[Creality CR-10 S4]]
+This is an old page, for archival purposes only. As of 2017, Hacksburg has two 3D printers; the [[Printrbot Simple Maker's Kit]] and the [[Creality CR-10 S4]]
+
 ---
+
 After talking for a long time, and slow attenuation of the people who are interested, we've decided to start simpler. We're going to buy a [Printrbot Simple Maker's Kit](http://printrbot.com/shop/simple-makers-kit-2/), and set it up in a weekend. Later, once we have experience building that, we'll resume work on the Prusa i3 build we started in January.
 
 Any and all notes about 3D Printer preferences should go here.
