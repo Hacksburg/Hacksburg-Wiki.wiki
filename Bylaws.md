@@ -30,7 +30,7 @@ Membership in Hacksburg is open to natural persons meeting the following criteri
   - The person agrees to pay membership dues as per Section 4.
 
 ## Section 3: Admission
-  - A person shall be admitted to the General Membership of Hacksburg when the person satisfies the admission requirements as listed in the [[admissions|Admissions Policy]].
+  - A person shall be admitted to the General Membership of Hacksburg when the person satisfies the admission requirements as listed in the [[Admissions Policy|admissions]].
 
 ## Section 4: Membership Dues
   - The dues structure for Hacksburg shall be defined in the Admissions Policy.
@@ -91,7 +91,7 @@ Unless otherwise noted, the following shall govern the qualification, election, 
 
 ### Safety Officer
   - The Safety Officer shall ensure that Hacksburg is in compliance with all laws and regulations regarding equipment and facility safety.
-  - The Safety Officer shall maintain and keep up-to-date Hacksburg's [[policy:safety:start|safety policies]].
+  - The Safety Officer shall maintain and keep up-to-date Hacksburg's [[safety policies]].
   - The Safety Officer shall be responsible for developing best practices for operation of common equipment, and promulgating those practices to the other members.
   - The Safety Officer shall be responsible for verifying that members using common equipment have been trained on the best practices for that equipment.
 
