@@ -36,7 +36,7 @@ Be prepared to answer questions about the event. In some cases, for larger event
 
 Decisions of the Board of Directors concerning events are final.
 
-## Event Access =====
+## Event Access
 Access to Hacksburg events are divided into three categories.
     * **Members Only** events are restricted to members of Hacksburg.
     * **Public** events are open to the general public.
