@@ -1,5 +1,3 @@
-Admissions Policy
-
 ## Membership Qualifications
 
 Membership qualifications are enumerated in [[Article II, Section 2 of our Bylaws|bylaws#section_2qualifications]].
