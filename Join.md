@@ -14,7 +14,7 @@ To become a member, you need to fill out the [[Membership Application and the Li
 
 Next, you pay membership dues. The current dues are as follows:
 
-**General Membership Dues Structure**
+#### General Membership Dues Structure
 
 | Membership Term | Membership Rate (USD) | Membership Class |
 | --------------- | --------------------- | ---------------- |
@@ -24,7 +24,7 @@ Next, you pay membership dues. The current dues are as follows:
 | 1 month         | $40.00                | Full             |
 | 5 days (non-contiguous) | $32.00        | Associate        |
 
-**Student Membership Dues Structure**
+#### Student Membership Dues Structure
 
 | Membership Term | Membership Rate (USD) | Membership Class |
 | --------------- | --------------------- | ---------------- |
@@ -34,7 +34,7 @@ Next, you pay membership dues. The current dues are as follows:
 | 1 month         | $32.00                | Full             |
 | 5 days (non-contiguous) | $24.00        | Associate        |
 
-**Group Membership Dues Structure**
+#### Group Membership Dues Structure
 
 | Membership Term | Membership Rate (USD) | Membership Class |
 | --------------- | --------------------- | ---------------- |
