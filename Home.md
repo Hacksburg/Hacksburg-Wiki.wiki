@@ -27,7 +27,7 @@ We're a 501c3 non-profit and love donations! Read more [[here|Donations]].
 
 ## Tools
 * [[Electronics Bench]]
-* [[Wood Shop]] / [[Metal Shop]]
+* [[Wood Shop/Metal Shop|Wood Metal Shop]]
 * [[3D Printing]]
 * [[Sewing corner]]
 * [[Computers, displays, and internet connectivity]]
