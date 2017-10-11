@@ -14,7 +14,7 @@ This page will document (or index documents) that detail Hacksburg's varied infr
   * [[Onboarding Procedures]]
   * [[Equipment Intake]]
   * [[Running a Meeting]]
-  * [[Planning an Event]]
+  * [[Planning an Event|Events]]
 ## Online Infrastructure
   * [[Overview]]
   * On-Premises Services
