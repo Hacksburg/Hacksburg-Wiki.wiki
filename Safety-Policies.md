@@ -1,8 +1,6 @@
 This is a landing page to collect all of Hacksburg's various and sundry Safety Policies.
 
-|**Failure to abide by these policies will result in severe penalties, including (but not limited to) termination of membership and being banned from re-joining.**
-
-**You have been warned.**|
+|**Failure to abide by these policies will result in severe penalties, including (but not limited to) termination of membership and being banned from re-joining.  You have been warned.**|
 |---|
 
 ## General Policies
