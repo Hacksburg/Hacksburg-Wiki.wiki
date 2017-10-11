@@ -15,7 +15,7 @@ And scaleablity (i.e. it is easily modified to increase build volume. Would use 
 
 **Cons:**
   * Expensive
-  * Bed-leveling solution not the best; may need tweaking (see [[http://community.reprapwilson3d.com/t/simple-tweak-improves-accuracy-of-z-probe-switch-video/897|here]])
+  * Bed-leveling solution not the best; may need tweaking (see [here](http://community.reprapwilson3d.com/t/simple-tweak-improves-accuracy-of-z-probe-switch-video/897))
   * Looks like higher-temp materials (PETG, Nylon) out of reach without hot end swap (see  [here](http://community.reprapwilson3d.com/t/e3d-v6-extruder-upgrade/964))
   * May be possible to expand the build area, but a cursory check of the forums hasn't revealed anyone's experience with this; could be uncharted waters
   * Still uses 8-bit Arduino knockoff on the main board; this isn't much of a downside, though, as many 3D printers will have this issue
