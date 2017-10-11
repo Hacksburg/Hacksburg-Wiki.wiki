@@ -15,45 +15,45 @@ We're a 501c3 non-profit and love donations! Read more [[here|Donations]].
 * November 12, 2pm - [[Foam Armor Class|2017_FoamArmorClass]]
 
 ### Other Events
-* Future Events
-* Events Archive
+* [[Future Events]]
+* [[Events Archive]]
 
 ### Tools
-* Electronics Bench
-* Wood Shop / Metal Shop
-* 3D Printing
-* Sewing corner
-* Computers, displays, and internet connectivity
-* Inventory
-* Tool Wishlist – Please use this set of pages to offer donations or to request tools.
+* [[Electronics Bench]]
+* [[Wood Shop]] / [[Metal Shop]]
+* [[3D Printing]]
+* [[Sewing corner]]
+* [[Computers, displays, and internet connectivity]]
+* [[Inventory]]
+* [[Tool Wishlist]] – Please use this set of pages to offer donations or to request tools.
 
 ### Projects
-* New 3D printer
-* Vacuum former
+* [[New 3D printer]]
+* [[Vacuum former]]
 
 ### Archived Projects
-* Ideas for Let's Code Blacksburg Classes
-* Ideas for Radford Creativity Class
-* The Search for (and finding of) a 3D Printer
-* 2015 Summer Booth Project
+* [[Ideas for Let's Code Blacksburg Classes]]
+* [[Ideas for Radford Creativity Class]]
+* [[The Search for (and finding of) a 3D Printer]]
+* [[2015 Summer Booth Project]]
 
 ### Administration
-* Policies
-* Admissions
-* Community Agreement
-* Space Rules
-* Safety Policies
-* Events
-* Bylaws
-* Proposed Bylaws Changes 2015-12-01
-* Bylaws (v1)
+* [[Policies
+* [[Admissions
+* [[Community Agreement
+* [[Space Rules
+* [[Safety Policies
+* [[Events
+* [[Bylaws]]
+  * [[Proposed Bylaws Changes 2015-12-01]]
+  * [[Bylaws (v1)]]
 
 ### Forms
-* Membership Application
-* Equipment Donation Form
-* Equipment Loan Form
-* Event Request Form
-* Paper PDF Forms
+* [[Membership Application]]
+* [[Equipment Donation Form]]
+* [[Equipment Loan Form]]
+* [[Event Request Form]]
+* [[Paper PDF Forms]]
 
 ### Administrivia
 * Meeting Agendas and Minutes
