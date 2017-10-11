@@ -4,7 +4,7 @@
       * Has a heated bed (heats slowly, max 75 C, can be raised by insulated bed or building enclosure)
       * Can work PLA
       * **Workflow:** Standalone, prints gcode via micro-SD card, can be connected to computer via USB
-  * [[Printrbot Simple Makers Kit]]
+  * [[Printrbot Simple Maker's Kit]]
       * **Build Area:** Roughly 4x4x4 inches
       * Can work PLA and ABS (has heated bed)
       * **Workflow:** Connected to computer with Cura 2.4 series slicer.
