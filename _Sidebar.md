@@ -4,7 +4,7 @@
 * Events
   * [[Future Events]]
   * [[Events Archive]]
-* [[Tools]]
+* [Tools](https://github.com/Hacksburg/Hacksburg-Wiki/wiki#tools)
 * [[Projects]]
   * [[Archived Projects]]
 * Administration
