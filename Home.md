@@ -12,7 +12,7 @@ We're a 501c3 non-profit and love donations! Read more [[here|Donations]].
 
 ### Upcoming Events
 * October 14, 9am to 3pm - [Repair Cafe at the NRV ReStore](https://www.facebook.com/events/1733510660283858/)
-* November 12, 2pm - [[Foam Armor Class|events-2017-FoamArmorClass]]
+* November 12, 2pm - [[Foam Armor Class|2017_FoamArmorClass]]
 
 ### Other Events
 * Future Events
