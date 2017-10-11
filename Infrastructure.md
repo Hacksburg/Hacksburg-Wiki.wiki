@@ -8,7 +8,7 @@ This page will document (or index documents) that detail Hacksburg's varied infr
   * [[Current Officers]]
   * [[Annual Legal Procedures]]
   * [[Inventory]]
-  * [[Running an Election]]
+  * [[Running an Election|Bylaws#article-vi-elections]]
 ## Operational Infrastructure
   * [[Pre-Membership Information]]
   * [[Onboarding Procedures]]
