@@ -1,4 +1,4 @@
-* [[Main Page|]]
+* [Main Page](https://github.com/Hacksburg/Hacksburg-Wiki/wiki)
 * [[Donations]]
 * Events
   * [[Future Events]]
