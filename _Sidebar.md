@@ -1,4 +1,4 @@
-* [[Main Page]]
+* [[Main Page|]]
 * [[Donations]]
 * Events
   * [[Future Events]]
