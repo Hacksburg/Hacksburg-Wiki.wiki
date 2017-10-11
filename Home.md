@@ -38,7 +38,7 @@ We're a 501c3 non-profit and love donations! Read more [[here|Donations]].
 * [[New 3D printer]]
 * [[Vacuum former]]
 
-## Archived Projects
+### Archived Projects
 * [[Ideas for Let's Code Blacksburg Classes]]
 * [[Ideas for Radford Creativity Class]]
 * [[The Search for (and finding of) a 3D Printer]]
